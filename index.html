@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Kavárna – 3.CS Barbora Liscová</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#fffaf7;
+      --text:#1f1f1f;
+      --muted:#444;
+      --accent:#c07c5d;
+      --accent-2:#8b4b32;
+      --radius:16px;
+      font-family:'Poppins',sans-serif;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--text);line-height:1.7;font-weight:500}
+    header{position:sticky;top:0;background:rgba(255,250,247,0.95);backdrop-filter:blur(6px);border-bottom:1px solid #f0e6e2;z-index:10}
+    .wrap{max-width:1100px;margin:0 auto;padding:24px}
+    nav{display:flex;justify-content:space-between;align-items:center}
+    nav ul{display:flex;gap:20px;list-style:none;margin:0;padding:0}
+    nav a{text-decoration:none;color:var(--text);font-weight:600}
+    nav a:hover{color:var(--accent)}
+    .logo{font-weight:800;color:var(--accent-2);font-size:20px}
+    .hero{display:grid;grid-template-columns:1fr 400px;gap:30px;align-items:center;padding:60px 0}
+    .hero h1{font-size:clamp(28px,4vw,48px);margin:0;color:var(--accent-2)}
+    .hero p{color:var(--muted)}
+    .card{background:white;padding:20px;border-radius:var(--radius);box-shadow:0 8px 30px rgba(0,0,0,0.05)}
+    section{padding:60px 0;border-top:1px solid #f0e6e2}
+    h2{color:var(--accent-2)}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px;margin-top:20px}
+    .feature{background:white;padding:20px;border-radius:12px;border:1px solid #eee}
+    .muted{color:var(--muted)}
+    footer{text-align:center;padding:40px 0;color:var(--muted)}
+    .btn{background:var(--accent);color:white;padding:10px 16px;border-radius:10px;text-decoration:none;font-weight:600}
+    .btn:hover{background:var(--accent-2)}
+    img{width:100%;border-radius:12px;margin-top:10px}
+    html{scroll-behavior:smooth}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <nav>
+        <div class="logo">☕ Kavárna</div>
+        <ul>
+          <li><a href="#onas">O nás</a></li>
+          <li><a href="#sluzby">Služby</a></li>
+          <li><a href="#reference">Reference</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#rezervace">Rezervace</a></li>
+          <li><a href="#kontakt">Kontakt</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <div>
+        <h1>Kavárna – z lásky ke kávě a pohodě</h1>
+        <p>Naše kavárna vznikla z lásky ke kávě, sladkému pečení a chvíli pohody. Každý den pro vás připravujeme výběrovou kávu a domácí dezerty, které děláme s radostí, poctivě a z kvalitních surovin.</p>
+        <a href="#menu" class="btn" style="margin-top:20px;display:inline-block">Zobrazit menu</a>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=800&q=60" alt="Kavárna interiér">
+      </div>
+    </section>
+
+    <section id="onas">
+      <h2>O nás</h2>
+      <p class="muted">Naše kavárna vznikla z lásky ke kávě, sladkému pečení a chvíli pohody. Každý den pro vás připravujeme výběrovou kávu a domácí dezerty, které děláme s radostí, poctivě a z kvalitních surovin. Chceme, aby se u nás každý cítil jako doma – ať už přijedete na rychlé espresso, snídani s přáteli nebo na dortík k odpolednímu klidu.</p>
+      <img src="https://images.unsplash.com/photo-1498804103079-a6351b050096?auto=format&fit=crop&w=900&q=60" alt="Káva a zákusek">
+    </section>
+
+    <section id="sluzby">
+      <h2>Služby</h2>
+      <div class="grid">
+        <div class="feature">
+          <h3>Domácí cukrářské výrobky</h3>
+          <p class="muted">Veškeré dezerty a zákusky připravujeme ručně podle tradičních receptur, s důrazem na čerstvost a poctivé suroviny.</p>
+          <img src="https://nebespan.cz/wp-content/uploads/2020/12/minidezerty-nebespan-1024x768.jpg" alt="Dorty a zákusky">
+        </div>
+        <div class="feature">
+          <h3>Káva nejvyšší kvality</h3>
+          <p class="muted">Podáváme pečlivě připravenou kávu z vybraných zrn. Ať už preferujete espresso, cappuccino nebo filtrovanou kávu.</p>
+          <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=800&q=60" alt="Espresso a cappuccino">
+        </div>
+        <div class="feature">
+          <h3>Příjemné posezení</h3>
+          <p class="muted">Naše kavárna disponuje útulným vnitřním prostorem i venkovní zahrádkou.</p>
+          <img src="https://images.unsplash.com/photo-1504754524776-8f4f37790ca0?auto=format&fit=crop&w=800&q=60" alt="Zahrádka kavárny">
+        </div>
+      </div>
+    </section>
+
+    <section id="reference">
+      <h2>Reference</h2>
+      <div class="grid">
+        <div class="feature"><em>„Kavárna nabízí skvělé zákusky, které chutnají jako od babičky.“</em><br>— Jana M.</div>
+        <div class="feature"><em>„Velmi příjemné prostředí, ochotný personál a výborná káva.“</em><br>— Petr K.</div>
+        <div class="feature"><em>„Domácí dezerty jsou čerstvé a opravdu vynikající.“</em><br>— Michaela S.</div>
+      </div>
+      <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=900&q=60" alt="Zákazníci kavárny">
+    </section>
+
+    <section id="menu">
+      <h2>Menu</h2>
+      <div class="grid">
+        <div class="feature">
+          <h3>Čerstvě připravená káva</h3>
+          <p class="muted">Espresso, cappuccino, latte, filtrovaná káva a další speciality.</p>
+          <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&w=800&q=60" alt="Šálek kávy">
+        </div>
+        <div class="feature">
+          <h3>Domácí cukrářské výrobky</h3>
+          <p class="muted">Tradiční i moderní dezerty, dorty a sladké pečivo pečené s důrazem na čerstvost.</p>
+          <img src="https://www.czechspecials.cz/getattachment/a0db706e-10c8-4511-9ccf-70b722092c5f/kremrole-pixa.jpg?lang=cs-CZ&ext=.jpg" alt="Dort a zákusky">
+        </div>
+        <div class="feature">
+          <h3>Teplé a studené nápoje</h3>
+          <p class="muted">Čaje, horká čokoláda, osvěžující limonády, domácí sirupy a nealko nápoje.</p>
+          <img src="https://images.unsplash.com/photo-1497534446932-c925b458314e?auto=format&fit=crop&w=800&q=60" alt="Studené nápoje">
+        </div>
+      </div>
+    </section>
+
+    <section id="rezervace">
+      <h2>Rezervace</h2>
+      <p class="muted">Pro vaše pohodlí nabízíme možnost rezervace stolů v naší kavárně. Rezervaci lze provést telefonicky nebo e-mailem. Doporučujeme rezervovat o víkendech a během svátků.</p>
+      <div class="card" style="max-width:400px;margin-top:20px">
+        <p><strong>Telefon:</strong> +420 123 456 789<br><strong>E-mail:</strong> rezervace@kavarna.cz</p>
+        <p>Těšíme se na vaši návštěvu a rádi vám zajistíme příjemné posezení v našem interiéru nebo na zahrádce.</p>
+      </div>
+    </section>
+
+    <section id="kontakt">
+      <h2>Kontakt</h2>
+      <p class="muted">Kavárna | 3.CS Barbora Liscová<br>Otevřeno denně 8:00–19:00<br>E-mail: <a href="mailto:info@kavarna.cz">info@kavarna.cz</a></p>
+      <img src="https://images.unsplash.com/photo-1521017432531-fbd92d768814?auto=format&fit=crop&w=900&q=60" alt="Exteriér kavárny">
+    </section>
+  </main>
+
+  <footer>
+    © 2025 Kavárna — Vytvořila Barbora Liscová
+  </footer>
+</body>
+</html>
